@@ -24,10 +24,16 @@ Without prior written permission from the author, you may not:
 - share, publish, distribute or sell a modified version of the Software, or any work derived from it;
 - include the Software, or any part of it, in another package, product or repository;
 - remove or alter the copyright and license notices;
-- present the Software, or any part of it, as your own work.
+- present the Software, or any part of it, as your own work;
+- decompile, de-obfuscate, disassemble or reverse engineer the compiled parts of the Software.
 
-The source code is visible so that it can run in Unity and so that problems can be reported. Being
-able to read it is not permission to reuse it.
+Most of the Software is delivered compiled; its source is not published. A few files stay readable
+because Unity needs them that way. Being able to read a file is not permission to reuse it.
+
+## Third-party parts
+
+Parts written by other people, and the software the tools work with, are listed in `CREDITS.md` with
+their own licenses. Those licenses apply to those parts; this license applies to everything else.
 
 ## AI and machine learning
 
