@@ -30,7 +30,7 @@ namespace ZeroShugan.ShuganUnityTools
         public int    minor = 0;
         public int    patch = 0;
 
-        public string exportFolder  = "";           // absolute; defaults to <project-parent>/PACKAGE
+        public string exportFolder  = "";           // counted from the project folder when nearby ("../../PACKAGE"), else a full path; empty = <project-parent>/PACKAGE
 
         // Root assets the user explicitly wants to ship (direct refs — survive renames/moves).
         public List<Object> rootAssets = new List<Object>();
